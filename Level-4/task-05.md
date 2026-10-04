@@ -128,7 +128,6 @@ variable "KKE_STEP_FUNCTION_NAME" {
 
 - `./outputs.tf`:
 
-
 ```tf
 output "kke_sns_topic_name" {
   value = module.sns.kke_sns_topic
@@ -228,7 +227,7 @@ resource "aws_sfn_state_machine" "this" {
 }
 ```
 
-- `./mocules/stepfunctions/outputs.tf`:
+- `./modules/stepfunctions/outputs.tf`:
 
 ```tf
 output "kke_step_function_name" {
@@ -236,10 +235,3 @@ output "kke_step_function_name" {
 }
 ```
 
-
-
-Error:
-
-```
-Step Functions data source does not depend on the SSM parameter.
-```
